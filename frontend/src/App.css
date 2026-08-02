@@ -1,0 +1,28 @@
+/* App.css — small custom styles that Tailwind utility classes don't cover */
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* smooth background transitions when switching cities/themes */
+.transition-all {
+  transition-property: background-color, color, border-color, opacity, transform;
+}
+/* App.css — small custom styles that Tailwind utility classes don't cover */
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* smooth background transitions when switching cities/themes */
+.transition-all {
+  transition-property: background-color, color, border-color, opacity, transform;
+}
